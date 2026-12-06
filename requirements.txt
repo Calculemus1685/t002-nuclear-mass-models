@@ -1,0 +1,9 @@
+# Die Fassungen, unter denen die veroeffentlichten Zahlen entstanden sind.
+# Genau diese, nicht "mindestens diese": eine andere scipy-Fassung kann einen
+# Minimierer anders beenden, und dann steht hier eine andere Zahl.
+numpy==2.5.2
+scipy==1.18.0
+matplotlib==3.11.1
+pandas==3.0.5
+astropy==8.0.1
+requests==2.34.2

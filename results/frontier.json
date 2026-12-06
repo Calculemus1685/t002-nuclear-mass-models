@@ -1,0 +1,602 @@
+[
+  {
+    "model": "BW1936",
+    "test_set": "AME1993",
+    "test_set_size": 631,
+    "n_covered_by_model": 631,
+    "rms": 20.283895349158463,
+    "mean": -16.1247945134156,
+    "out_of_sample": true,
+    "fit_vintage": "AME1993"
+  },
+  {
+    "model": "BW1936",
+    "test_set": "AME2003",
+    "test_set_size": 322,
+    "n_covered_by_model": 322,
+    "rms": 22.076012969239276,
+    "mean": -15.872008096998787,
+    "out_of_sample": true,
+    "fit_vintage": "AME1993"
+  },
+  {
+    "model": "BW1936",
+    "test_set": "AME2012",
+    "test_set_size": 121,
+    "n_covered_by_model": 121,
+    "rms": 22.15449248180804,
+    "mean": -16.167437471843648,
+    "out_of_sample": true,
+    "fit_vintage": "AME1993"
+  },
+  {
+    "model": "BW1936",
+    "test_set": "AME2016",
+    "test_set_size": 71,
+    "n_covered_by_model": 71,
+    "rms": 23.560151229318702,
+    "mean": -17.05674522415427,
+    "out_of_sample": true,
+    "fit_vintage": "AME1993"
+  },
+  {
+    "model": "DZ10",
+    "test_set": "AME1993",
+    "test_set_size": 631,
+    "n_covered_by_model": 631,
+    "rms": 0.8145792962816533,
+    "mean": -0.03026616798732162,
+    "out_of_sample": false,
+    "fit_vintage": "AME1995"
+  },
+  {
+    "model": "DZ10",
+    "test_set": "AME2003",
+    "test_set_size": 322,
+    "n_covered_by_model": 322,
+    "rms": 0.9114909254435597,
+    "mean": 0.03952417391304334,
+    "out_of_sample": true,
+    "fit_vintage": "AME1995"
+  },
+  {
+    "model": "DZ10",
+    "test_set": "AME2012",
+    "test_set_size": 121,
+    "n_covered_by_model": 121,
+    "rms": 0.997218756125416,
+    "mean": 0.12377994214875998,
+    "out_of_sample": true,
+    "fit_vintage": "AME1995"
+  },
+  {
+    "model": "DZ10",
+    "test_set": "AME2016",
+    "test_set_size": 71,
+    "n_covered_by_model": 71,
+    "rms": 0.821686026092221,
+    "mean": 0.156886464788732,
+    "out_of_sample": true,
+    "fit_vintage": "AME1995"
+  },
+  {
+    "model": "DZ28",
+    "test_set": "AME1993",
+    "test_set_size": 631,
+    "n_covered_by_model": 631,
+    "rms": 0.5895431892955919,
+    "mean": -0.09197932171156886,
+    "out_of_sample": true,
+    "fit_vintage": "AME1993"
+  },
+  {
+    "model": "DZ28",
+    "test_set": "AME2003",
+    "test_set_size": 322,
+    "n_covered_by_model": 322,
+    "rms": 0.7430558081108034,
+    "mean": -0.15304414906832295,
+    "out_of_sample": true,
+    "fit_vintage": "AME1993"
+  },
+  {
+    "model": "DZ28",
+    "test_set": "AME2012",
+    "test_set_size": 121,
+    "n_covered_by_model": 121,
+    "rms": 0.8356675713363529,
+    "mean": 0.0031849008264456607,
+    "out_of_sample": true,
+    "fit_vintage": "AME1993"
+  },
+  {
+    "model": "DZ28",
+    "test_set": "AME2016",
+    "test_set_size": 71,
+    "n_covered_by_model": 71,
+    "rms": 0.6329720329662913,
+    "mean": -0.05887409859154982,
+    "out_of_sample": true,
+    "fit_vintage": "AME1993"
+  },
+  {
+    "model": "FRDM1992",
+    "test_set": "AME1993",
+    "test_set_size": 631,
+    "n_covered_by_model": 631,
+    "rms": 0.7104676243810334,
+    "mean": -0.16972892551505514,
+    "out_of_sample": true,
+    "fit_vintage": "AME1993"
+  },
+  {
+    "model": "FRDM1992",
+    "test_set": "AME2003",
+    "test_set_size": 322,
+    "n_covered_by_model": 322,
+    "rms": 0.8963902087760436,
+    "mean": -0.1272677515527949,
+    "out_of_sample": true,
+    "fit_vintage": "AME1993"
+  },
+  {
+    "model": "FRDM1992",
+    "test_set": "AME2012",
+    "test_set_size": 121,
+    "n_covered_by_model": 121,
+    "rms": 1.0594852682245524,
+    "mean": -0.24772419008264474,
+    "out_of_sample": true,
+    "fit_vintage": "AME1993"
+  },
+  {
+    "model": "FRDM1992",
+    "test_set": "AME2016",
+    "test_set_size": 71,
+    "n_covered_by_model": 71,
+    "rms": 0.8809613183202966,
+    "mean": -0.45859240845070437,
+    "out_of_sample": true,
+    "fit_vintage": "AME1993"
+  },
+  {
+    "model": "HFB-14",
+    "test_set": "AME1993",
+    "test_set_size": 631,
+    "n_covered_by_model": 631,
+    "rms": 0.8545697148252339,
+    "mean": -0.41914255467511874,
+    "out_of_sample": false,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "HFB-14",
+    "test_set": "AME2003",
+    "test_set_size": 322,
+    "n_covered_by_model": 322,
+    "rms": 1.0078985365253448,
+    "mean": -0.5276093664596275,
+    "out_of_sample": true,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "HFB-14",
+    "test_set": "AME2012",
+    "test_set_size": 121,
+    "n_covered_by_model": 121,
+    "rms": 1.1175252410252996,
+    "mean": -0.50028617355372,
+    "out_of_sample": true,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "HFB-14",
+    "test_set": "AME2016",
+    "test_set_size": 71,
+    "n_covered_by_model": 71,
+    "rms": 1.120077118011134,
+    "mean": -0.5212684647887336,
+    "out_of_sample": true,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "HFB-17",
+    "test_set": "AME1993",
+    "test_set_size": 631,
+    "n_covered_by_model": 631,
+    "rms": 0.6021958005658494,
+    "mean": -0.13619485261489658,
+    "out_of_sample": false,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "HFB-17",
+    "test_set": "AME2003",
+    "test_set_size": 322,
+    "n_covered_by_model": 322,
+    "rms": 0.7172982631046261,
+    "mean": -0.1584478757763972,
+    "out_of_sample": true,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "HFB-17",
+    "test_set": "AME2012",
+    "test_set_size": 121,
+    "n_covered_by_model": 121,
+    "rms": 0.8297860753079281,
+    "mean": -0.117310966942149,
+    "out_of_sample": true,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "HFB-17",
+    "test_set": "AME2016",
+    "test_set_size": 71,
+    "n_covered_by_model": 71,
+    "rms": 0.7587440637235914,
+    "mean": -0.12929663380281697,
+    "out_of_sample": true,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "HFB-21",
+    "test_set": "AME1993",
+    "test_set_size": 631,
+    "n_covered_by_model": 631,
+    "rms": 0.6212930642588609,
+    "mean": -0.1312503201267825,
+    "out_of_sample": false,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "HFB-21",
+    "test_set": "AME2003",
+    "test_set_size": 322,
+    "n_covered_by_model": 322,
+    "rms": 0.744962237730355,
+    "mean": -0.11375843478260854,
+    "out_of_sample": true,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "HFB-21",
+    "test_set": "AME2012",
+    "test_set_size": 121,
+    "n_covered_by_model": 121,
+    "rms": 0.8935295894029313,
+    "mean": 0.006160107438016256,
+    "out_of_sample": true,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "HFB-21",
+    "test_set": "AME2016",
+    "test_set_size": 71,
+    "n_covered_by_model": 71,
+    "rms": 0.7964992474178477,
+    "mean": 0.01675970422535167,
+    "out_of_sample": true,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "HFB-24",
+    "test_set": "AME1993",
+    "test_set_size": 631,
+    "n_covered_by_model": 631,
+    "rms": 0.5904940046612291,
+    "mean": -0.11234382250396156,
+    "out_of_sample": false,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "HFB-24",
+    "test_set": "AME2003",
+    "test_set_size": 322,
+    "n_covered_by_model": 322,
+    "rms": 0.68740879502864,
+    "mean": -0.05198824844720495,
+    "out_of_sample": false,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "HFB-24",
+    "test_set": "AME2012",
+    "test_set_size": 121,
+    "n_covered_by_model": 121,
+    "rms": 0.8593477880681248,
+    "mean": 0.057317132231404645,
+    "out_of_sample": true,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "HFB-24",
+    "test_set": "AME2016",
+    "test_set_size": 71,
+    "n_covered_by_model": 71,
+    "rms": 0.736266011621881,
+    "mean": 0.0785906901408446,
+    "out_of_sample": true,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "HFB-27*",
+    "test_set": "AME1993",
+    "test_set_size": 631,
+    "n_covered_by_model": 630,
+    "rms": 0.5296980076726259,
+    "mean": -0.1423912412698412,
+    "out_of_sample": false,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "HFB-27*",
+    "test_set": "AME2003",
+    "test_set_size": 322,
+    "n_covered_by_model": 322,
+    "rms": 0.6122242974815899,
+    "mean": -0.1205907329192546,
+    "out_of_sample": false,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "HFB-27*",
+    "test_set": "AME2012",
+    "test_set_size": 121,
+    "n_covered_by_model": 121,
+    "rms": 0.7138196973758225,
+    "mean": -0.08400518181818155,
+    "out_of_sample": true,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "HFB-27*",
+    "test_set": "AME2016",
+    "test_set_size": 71,
+    "n_covered_by_model": 71,
+    "rms": 0.6754960185946304,
+    "mean": -0.06507128169014047,
+    "out_of_sample": true,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "HFB-31",
+    "test_set": "AME1993",
+    "test_set_size": 631,
+    "n_covered_by_model": 631,
+    "rms": 0.5975167429972922,
+    "mean": -0.080854123613312,
+    "out_of_sample": false,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "HFB-31",
+    "test_set": "AME2003",
+    "test_set_size": 322,
+    "n_covered_by_model": 322,
+    "rms": 0.7219909892966698,
+    "mean": -0.02341681987577647,
+    "out_of_sample": false,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "HFB-31",
+    "test_set": "AME2012",
+    "test_set_size": 121,
+    "n_covered_by_model": 121,
+    "rms": 0.9112785034087737,
+    "mean": 0.068474157024793,
+    "out_of_sample": true,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "HFB-31",
+    "test_set": "AME2016",
+    "test_set_size": 71,
+    "n_covered_by_model": 71,
+    "rms": 0.8777082958168096,
+    "mean": 0.039858295774647355,
+    "out_of_sample": true,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "WS4",
+    "test_set": "AME1993",
+    "test_set_size": 631,
+    "n_covered_by_model": 631,
+    "rms": 0.30645289200287473,
+    "mean": 0.01929674801901763,
+    "out_of_sample": false,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "WS4",
+    "test_set": "AME2003",
+    "test_set_size": 322,
+    "n_covered_by_model": 322,
+    "rms": 0.3429611200436706,
+    "mean": 0.034908645962732944,
+    "out_of_sample": false,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "WS4",
+    "test_set": "AME2012",
+    "test_set_size": 121,
+    "n_covered_by_model": 121,
+    "rms": 0.3658855412022787,
+    "mean": 0.09531465289256169,
+    "out_of_sample": true,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "WS4",
+    "test_set": "AME2016",
+    "test_set_size": 71,
+    "n_covered_by_model": 71,
+    "rms": 0.3556069798254498,
+    "mean": 0.07642026760563343,
+    "out_of_sample": true,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "WS4+RBF",
+    "test_set": "AME1993",
+    "test_set_size": 631,
+    "n_covered_by_model": 631,
+    "rms": 0.21906610355748907,
+    "mean": 0.01141418066561027,
+    "out_of_sample": false,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "WS4+RBF",
+    "test_set": "AME2003",
+    "test_set_size": 322,
+    "n_covered_by_model": 322,
+    "rms": 0.26193132247221496,
+    "mean": 0.03431454658385076,
+    "out_of_sample": false,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "WS4+RBF",
+    "test_set": "AME2012",
+    "test_set_size": 121,
+    "n_covered_by_model": 121,
+    "rms": 0.3796571225620871,
+    "mean": 0.07684853719008239,
+    "out_of_sample": true,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "WS4+RBF",
+    "test_set": "AME2016",
+    "test_set_size": 71,
+    "n_covered_by_model": 71,
+    "rms": 0.3400758443438921,
+    "mean": 0.0716850563380277,
+    "out_of_sample": true,
+    "fit_vintage": "AME2012"
+  },
+  {
+    "model": "DZ28+RBF",
+    "test_set": "AME1993",
+    "test_set_size": 631,
+    "n_covered_by_model": 631,
+    "rms": 0.2635794745794072,
+    "mean": 0.007872469096649216,
+    "out_of_sample": false,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "DZ28+RBF",
+    "test_set": "AME2003",
+    "test_set_size": 322,
+    "n_covered_by_model": 322,
+    "rms": 0.3138727581842316,
+    "mean": 0.020947869565197053,
+    "out_of_sample": true,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "DZ28+RBF",
+    "test_set": "AME2012",
+    "test_set_size": 121,
+    "n_covered_by_model": 121,
+    "rms": 0.46388892692666794,
+    "mean": 0.044983247933869284,
+    "out_of_sample": true,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "DZ28+RBF",
+    "test_set": "AME2016",
+    "test_set_size": 71,
+    "n_covered_by_model": 71,
+    "rms": 0.39161368934230345,
+    "mean": 0.03830139436617215,
+    "out_of_sample": true,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "FRDM2012",
+    "test_set": "AME1993",
+    "test_set_size": 631,
+    "n_covered_by_model": 631,
+    "rms": 0.6138436884770991,
+    "mean": -0.05736759429477008,
+    "out_of_sample": false,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "FRDM2012",
+    "test_set": "AME2003",
+    "test_set_size": 322,
+    "n_covered_by_model": 322,
+    "rms": 0.7939266874751169,
+    "mean": -0.07555967701863367,
+    "out_of_sample": true,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "FRDM2012",
+    "test_set": "AME2012",
+    "test_set_size": 121,
+    "n_covered_by_model": 121,
+    "rms": 0.96158514518273,
+    "mean": -0.10119526446281063,
+    "out_of_sample": true,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "FRDM2012",
+    "test_set": "AME2016",
+    "test_set_size": 71,
+    "n_covered_by_model": 71,
+    "rms": 0.7864301789405506,
+    "mean": -0.31225438028169106,
+    "out_of_sample": true,
+    "fit_vintage": "AME2003"
+  },
+  {
+    "model": "BSkG3",
+    "test_set": "AME1993",
+    "test_set_size": 631,
+    "n_covered_by_model": 631,
+    "rms": 0.5849736378584509,
+    "mean": -0.13945951188589506,
+    "out_of_sample": false,
+    "fit_vintage": "AME2020"
+  },
+  {
+    "model": "BSkG3",
+    "test_set": "AME2003",
+    "test_set_size": 322,
+    "n_covered_by_model": 322,
+    "rms": 0.6787068891344058,
+    "mean": -0.14158452173913025,
+    "out_of_sample": false,
+    "fit_vintage": "AME2020"
+  },
+  {
+    "model": "BSkG3",
+    "test_set": "AME2012",
+    "test_set_size": 121,
+    "n_covered_by_model": 121,
+    "rms": 0.8289184123973226,
+    "mean": -0.19301344628099198,
+    "out_of_sample": false,
+    "fit_vintage": "AME2020"
+  },
+  {
+    "model": "BSkG3",
+    "test_set": "AME2016",
+    "test_set_size": 71,
+    "n_covered_by_model": 71,
+    "rms": 0.788976564127751,
+    "mean": -0.26042339436619727,
+    "out_of_sample": false,
+    "fit_vintage": "AME2020"
+  }
+]

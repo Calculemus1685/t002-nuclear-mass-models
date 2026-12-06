@@ -1,0 +1,74 @@
+[
+  {
+    "vintage": "AME1993",
+    "year": 1993,
+    "file": "ame1993_mass_exp.mas93",
+    "rows_total": 2650,
+    "measured_all": 1911,
+    "estimated_all": 739,
+    "N1_measured_ZN8": 1837,
+    "N2_measured_ZN8_sigma_lt_100keV": 1509,
+    "effective_sample_size": 1.6175504427724732,
+    "unparsable_rows": 0
+  },
+  {
+    "vintage": "AME1995",
+    "year": 1995,
+    "file": "ame1995_mass_exp.mas95",
+    "rows_total": 2931,
+    "measured_all": 1964,
+    "estimated_all": 967,
+    "N1_measured_ZN8": 1888,
+    "N2_measured_ZN8_sigma_lt_100keV": 1563,
+    "effective_sample_size": 1.568159430593219,
+    "unparsable_rows": 0
+  },
+  {
+    "vintage": "AME2003",
+    "year": 2003,
+    "file": "ame2003_mass.mas03",
+    "rows_total": 3179,
+    "measured_all": 2228,
+    "estimated_all": 951,
+    "N1_measured_ZN8": 2149,
+    "N2_measured_ZN8_sigma_lt_100keV": 1930,
+    "effective_sample_size": 1.9318019296879978,
+    "unparsable_rows": 0
+  },
+  {
+    "vintage": "AME2012",
+    "year": 2012,
+    "file": "ame2012_mass.mas12",
+    "rows_total": 3353,
+    "measured_all": 2438,
+    "estimated_all": 915,
+    "N1_measured_ZN8": 2353,
+    "N2_measured_ZN8_sigma_lt_100keV": 2235,
+    "effective_sample_size": 9.523787093479761,
+    "unparsable_rows": 0
+  },
+  {
+    "vintage": "AME2016",
+    "year": 2016,
+    "file": "ame2016_mass16.txt",
+    "rows_total": 3436,
+    "measured_all": 2498,
+    "estimated_all": 938,
+    "N1_measured_ZN8": 2408,
+    "N2_measured_ZN8_sigma_lt_100keV": 2271,
+    "effective_sample_size": 9.778110831426218,
+    "unparsable_rows": 0
+  },
+  {
+    "vintage": "AME2020",
+    "year": 2020,
+    "file": "ame2020_mass.mas20.txt",
+    "rows_total": 3558,
+    "measured_all": 2550,
+    "estimated_all": 1008,
+    "N1_measured_ZN8": 2457,
+    "N2_measured_ZN8_sigma_lt_100keV": 2339,
+    "effective_sample_size": 9.94561693259201,
+    "unparsable_rows": 0
+  }
+]

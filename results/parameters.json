@@ -1,0 +1,113 @@
+{
+  "mechanical": {
+    "DZ10": {
+      "values": [
+        0.7043,
+        17.7418,
+        16.2562,
+        37.5562,
+        53.9017,
+        0.4711,
+        2.1307,
+        0.021,
+        40.5356,
+        6.0632
+      ],
+      "n_values": 10,
+      "conversion_constants": [
+        7.28903,
+        8.07138
+      ],
+      "source_line": "data b/... in duflo-zuker96.f"
+    },
+    "DZ31": {
+      "n_slots": 33,
+      "zero_slots": [
+        20,
+        22
+      ],
+      "n_nonzero": 31,
+      "source_comment_fit": "Data=1751 RMS=0.330",
+      "source_line": "data a/... in dz31.f"
+    },
+    "WS4": {
+      "blocks": [
+        {
+          "names": [
+            "av",
+            "as",
+            "ac",
+            "csym",
+            "kappa",
+            "apair",
+            "g1",
+            "g2",
+            "c1",
+            "xi"
+          ],
+          "values": [
+            -15.5181,
+            17.409,
+            0.7092,
+            30.1594,
+            1.5189,
+            -5.8166,
+            0.01046,
+            -0.50689,
+            0.63087,
+            1.22305
+          ],
+          "n": 10,
+          "integer_valued": []
+        },
+        {
+          "names": [
+            "V0",
+            "R0",
+            "A0",
+            "Xlam0",
+            "ZCOUL",
+            "IMIRR",
+            "IRES"
+          ],
+          "values": [
+            -45.8564,
+            1.3804,
+            0.7642,
+            26.4796,
+            -1.0,
+            1.0,
+            1.0
+          ],
+          "n": 7,
+          "integer_valued": [
+            "ZCOUL",
+            "IMIRR",
+            "IRES"
+          ]
+        },
+        {
+          "names": [
+            "ct",
+            "cw",
+            "c2",
+            "kd",
+            "ks"
+          ],
+          "values": [
+            -0.7,
+            0.8705,
+            1.3371,
+            5.0086,
+            0.1536
+          ],
+          "n": 5,
+          "integer_valued": []
+        }
+      ],
+      "n_named_constants": 22,
+      "n_integer_valued": 3,
+      "source_line": "header block of WS4.txt"
+    }
+  }
+}

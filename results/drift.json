@@ -1,0 +1,57 @@
+[
+  {
+    "vintage": "AME1993",
+    "year": 1993,
+    "n_common_with_2020": 1826,
+    "rms_shift_MeV": 0.22009150079563894,
+    "median_abs_shift_MeV": 0.009711500000008755,
+    "max_abs_shift_MeV": 2.3383959999999995,
+    "n_shift_gt_100keV": 323,
+    "n_sigma_then_gt_100keV": 321,
+    "rms_shift_excluding_weak_MeV": 0.08792350599727836
+  },
+  {
+    "vintage": "AME1995",
+    "year": 1995,
+    "n_common_with_2020": 1879,
+    "rms_shift_MeV": 0.23165961930420742,
+    "median_abs_shift_MeV": 0.00989699999999516,
+    "max_abs_shift_MeV": 2.3383959999999995,
+    "n_shift_gt_100keV": 341,
+    "n_sigma_then_gt_100keV": 319,
+    "rms_shift_excluding_weak_MeV": 0.12569310199669634
+  },
+  {
+    "vintage": "AME2003",
+    "year": 2003,
+    "n_common_with_2020": 2135,
+    "rms_shift_MeV": 0.12641561038263677,
+    "median_abs_shift_MeV": 0.004708000000000823,
+    "max_abs_shift_MeV": 1.757131000000001,
+    "n_shift_gt_100keV": 201,
+    "n_sigma_then_gt_100keV": 211,
+    "rms_shift_excluding_weak_MeV": 0.06369776671018768
+  },
+  {
+    "vintage": "AME2012",
+    "year": 2012,
+    "n_common_with_2020": 2336,
+    "rms_shift_MeV": 0.05750493765310978,
+    "median_abs_shift_MeV": 0.0006774999999983322,
+    "max_abs_shift_MeV": 0.8719730000000041,
+    "n_shift_gt_100keV": 57,
+    "n_sigma_then_gt_100keV": 110,
+    "rms_shift_excluding_weak_MeV": 0.01881597287571675
+  },
+  {
+    "vintage": "AME2016",
+    "year": 2016,
+    "n_common_with_2020": 2386,
+    "rms_shift_MeV": 0.037215494501330076,
+    "median_abs_shift_MeV": 3.2000000004472895e-05,
+    "max_abs_shift_MeV": 0.6827560000000013,
+    "n_shift_gt_100keV": 36,
+    "n_sigma_then_gt_100keV": 122,
+    "rms_shift_excluding_weak_MeV": 0.01430131721211965
+  }
+]

@@ -1,0 +1,240 @@
+{
+  "D_H_MeV": 7.288971064,
+  "D_n_MeV": 8.07131806,
+  "fits": [
+    {
+      "frontier_sets": {
+        "AME1993": {
+          "n": 631,
+          "rms": 3.5983056536642235,
+          "out_of_sample": true
+        },
+        "AME2003": {
+          "n": 322,
+          "rms": 4.284665701130988,
+          "out_of_sample": true
+        },
+        "AME2012": {
+          "n": 121,
+          "rms": 4.230138119383549,
+          "out_of_sample": true
+        },
+        "AME2016": {
+          "n": 71,
+          "rms": 3.5686517034785132,
+          "out_of_sample": true
+        }
+      },
+      "vintage": "AME1993",
+      "year": 1993,
+      "n_train": 1837,
+      "coefficients_MeV": {
+        "a_v": 15.753021346691591,
+        "a_s": 17.964821310886066,
+        "a_c": 0.7176182050512523,
+        "a_a": 23.175858464111325,
+        "a_p": 11.921107627798616
+      },
+      "rms_in_own_vintage": 2.979950197764973,
+      "n_in_sample_2020": 1826,
+      "rms_in_sample_2020": 2.9710680447365174,
+      "n_out_of_sample_2020": 631,
+      "rms_out_of_sample_2020": 3.5983056536642235
+    },
+    {
+      "frontier_sets": {
+        "AME1993": {
+          "n": 631,
+          "rms": 3.5579425489827137,
+          "out_of_sample": false
+        },
+        "AME2003": {
+          "n": 322,
+          "rms": 4.257105233426211,
+          "out_of_sample": true
+        },
+        "AME2012": {
+          "n": 121,
+          "rms": 4.203563168486077,
+          "out_of_sample": true
+        },
+        "AME2016": {
+          "n": 71,
+          "rms": 3.5356788817163705,
+          "out_of_sample": true
+        }
+      },
+      "vintage": "AME1995",
+      "year": 1995,
+      "n_train": 1888,
+      "coefficients_MeV": {
+        "a_v": 15.738720378128201,
+        "a_s": 17.920990029604734,
+        "a_c": 0.7164275316097921,
+        "a_a": 23.162731860529092,
+        "a_p": 11.950140013449614
+      },
+      "rms_in_own_vintage": 2.9658396295656617,
+      "n_in_sample_2020": 1879,
+      "rms_in_sample_2020": 2.966177505324352,
+      "n_out_of_sample_2020": 578,
+      "rms_out_of_sample_2020": 3.6227849338925044
+    },
+    {
+      "frontier_sets": {
+        "AME1993": {
+          "n": 631,
+          "rms": 3.4172960848735556,
+          "out_of_sample": false
+        },
+        "AME2003": {
+          "n": 322,
+          "rms": 4.131276840907492,
+          "out_of_sample": true
+        },
+        "AME2012": {
+          "n": 121,
+          "rms": 4.0575054327821025,
+          "out_of_sample": true
+        },
+        "AME2016": {
+          "n": 71,
+          "rms": 3.3935734167674316,
+          "out_of_sample": true
+        }
+      },
+      "vintage": "AME2003",
+      "year": 2003,
+      "n_train": 2149,
+      "coefficients_MeV": {
+        "a_v": 15.662625991390223,
+        "a_s": 17.683441816010458,
+        "a_c": 0.7107640487285671,
+        "a_a": 23.048169481411886,
+        "a_p": 12.726028335976071
+      },
+      "rms_in_own_vintage": 2.933120794477591,
+      "n_in_sample_2020": 2135,
+      "rms_in_sample_2020": 2.916362090047401,
+      "n_out_of_sample_2020": 322,
+      "rms_out_of_sample_2020": 4.131276840907492
+    },
+    {
+      "frontier_sets": {
+        "AME1993": {
+          "n": 631,
+          "rms": 3.2651510152284935,
+          "out_of_sample": false
+        },
+        "AME2003": {
+          "n": 322,
+          "rms": 3.927757088324615,
+          "out_of_sample": false
+        },
+        "AME2012": {
+          "n": 121,
+          "rms": 3.8603634517425367,
+          "out_of_sample": true
+        },
+        "AME2016": {
+          "n": 71,
+          "rms": 3.2165545527564503,
+          "out_of_sample": true
+        }
+      },
+      "vintage": "AME2012",
+      "year": 2012,
+      "n_train": 2353,
+      "coefficients_MeV": {
+        "a_v": 15.604103670356656,
+        "a_s": 17.471520004862764,
+        "a_c": 0.7073395480221834,
+        "a_a": 22.985201979239765,
+        "a_p": 12.134012730349268
+      },
+      "rms_in_own_vintage": 3.0557629422276693,
+      "n_in_sample_2020": 2336,
+      "rms_in_sample_2020": 3.036395742142816,
+      "n_out_of_sample_2020": 121,
+      "rms_out_of_sample_2020": 3.8603634517425367
+    },
+    {
+      "frontier_sets": {
+        "AME1993": {
+          "n": 631,
+          "rms": 3.209576338792098,
+          "out_of_sample": false
+        },
+        "AME2003": {
+          "n": 322,
+          "rms": 3.846117037974605,
+          "out_of_sample": false
+        },
+        "AME2012": {
+          "n": 121,
+          "rms": 3.72276853630955,
+          "out_of_sample": false
+        },
+        "AME2016": {
+          "n": 71,
+          "rms": 3.1213558935584675,
+          "out_of_sample": true
+        }
+      },
+      "vintage": "AME2016",
+      "year": 2016,
+      "n_train": 2408,
+      "coefficients_MeV": {
+        "a_v": 15.564138833033377,
+        "a_s": 17.338632235062796,
+        "a_c": 0.7049723327953927,
+        "a_a": 22.8770943917843,
+        "a_p": 12.00405987867919
+      },
+      "rms_in_own_vintage": 3.09159936867589,
+      "n_in_sample_2020": 2386,
+      "rms_in_sample_2020": 3.0774107431183717,
+      "n_out_of_sample_2020": 71,
+      "rms_out_of_sample_2020": 3.1213558935584675
+    },
+    {
+      "frontier_sets": {
+        "AME1993": {
+          "n": 631,
+          "rms": 3.2048230366801618,
+          "out_of_sample": false
+        },
+        "AME2003": {
+          "n": 322,
+          "rms": 3.8387015697573807,
+          "out_of_sample": false
+        },
+        "AME2012": {
+          "n": 121,
+          "rms": 3.711432878349385,
+          "out_of_sample": false
+        },
+        "AME2016": {
+          "n": 71,
+          "rms": 3.1086373017586815,
+          "out_of_sample": false
+        }
+      },
+      "vintage": "AME2020",
+      "year": 2020,
+      "n_train": 2457,
+      "coefficients_MeV": {
+        "a_v": 15.565652577722554,
+        "a_s": 17.340691704868046,
+        "a_c": 0.7051775906257198,
+        "a_a": 22.87916734095862,
+        "a_p": 12.418512491307023
+      },
+      "rms_in_own_vintage": 3.0784696728865186,
+      "n_in_sample_2020": 2457,
+      "rms_in_sample_2020": 3.0784696728865186,
+      "n_out_of_sample_2020": 0,
+      "rms_out_of_sample_2020": NaN
+    }
+  ]
+}

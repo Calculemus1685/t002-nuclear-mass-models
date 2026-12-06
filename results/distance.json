@@ -1,0 +1,642 @@
+[
+  {
+    "model": "BW1936",
+    "fit_vintage": "AME1993",
+    "distance_lo": 0,
+    "distance_hi": 1,
+    "n": 1826,
+    "rms": 16.006601385037065
+  },
+  {
+    "model": "BW1936",
+    "fit_vintage": "AME1993",
+    "distance_lo": 1,
+    "distance_hi": 2,
+    "n": 271,
+    "rms": 18.06367149709398
+  },
+  {
+    "model": "BW1936",
+    "fit_vintage": "AME1993",
+    "distance_lo": 2,
+    "distance_hi": 3,
+    "n": 153,
+    "rms": 19.06723237981598
+  },
+  {
+    "model": "BW1936",
+    "fit_vintage": "AME1993",
+    "distance_lo": 3,
+    "distance_hi": 5,
+    "n": 141,
+    "rms": 19.391788086535364
+  },
+  {
+    "model": "BW1936",
+    "fit_vintage": "AME1993",
+    "distance_lo": 5,
+    "distance_hi": 8,
+    "n": 48,
+    "rms": 25.018653505565375
+  },
+  {
+    "model": "BW1936",
+    "fit_vintage": "AME1993",
+    "distance_lo": 8,
+    "distance_hi": null,
+    "n": 6,
+    "rms": 23.609129459395092
+  },
+  {
+    "model": "DZ10",
+    "fit_vintage": "AME1995",
+    "distance_lo": 0,
+    "distance_hi": 1,
+    "n": 1879,
+    "rms": 0.5296491133196911
+  },
+  {
+    "model": "DZ10",
+    "fit_vintage": "AME1995",
+    "distance_lo": 1,
+    "distance_hi": 2,
+    "n": 262,
+    "rms": 0.7986370041986636
+  },
+  {
+    "model": "DZ10",
+    "fit_vintage": "AME1995",
+    "distance_lo": 2,
+    "distance_hi": 3,
+    "n": 135,
+    "rms": 0.8226842237036259
+  },
+  {
+    "model": "DZ10",
+    "fit_vintage": "AME1995",
+    "distance_lo": 3,
+    "distance_hi": 5,
+    "n": 126,
+    "rms": 0.8296014198405329
+  },
+  {
+    "model": "DZ10",
+    "fit_vintage": "AME1995",
+    "distance_lo": 5,
+    "distance_hi": 8,
+    "n": 39,
+    "rms": 0.7519420185178446
+  },
+  {
+    "model": "DZ10",
+    "fit_vintage": "AME1995",
+    "distance_lo": 8,
+    "distance_hi": null,
+    "n": 4,
+    "rms": 1.4913923670106097
+  },
+  {
+    "model": "DZ28",
+    "fit_vintage": "AME1993",
+    "distance_lo": 0,
+    "distance_hi": 1,
+    "n": 1826,
+    "rms": 0.35478028075274093
+  },
+  {
+    "model": "DZ28",
+    "fit_vintage": "AME1993",
+    "distance_lo": 1,
+    "distance_hi": 2,
+    "n": 271,
+    "rms": 0.5035199552654939
+  },
+  {
+    "model": "DZ28",
+    "fit_vintage": "AME1993",
+    "distance_lo": 2,
+    "distance_hi": 3,
+    "n": 153,
+    "rms": 0.5804351051821248
+  },
+  {
+    "model": "DZ28",
+    "fit_vintage": "AME1993",
+    "distance_lo": 3,
+    "distance_hi": 5,
+    "n": 141,
+    "rms": 0.6583849982348006
+  },
+  {
+    "model": "DZ28",
+    "fit_vintage": "AME1993",
+    "distance_lo": 5,
+    "distance_hi": 8,
+    "n": 48,
+    "rms": 0.5599140407356256
+  },
+  {
+    "model": "DZ28",
+    "fit_vintage": "AME1993",
+    "distance_lo": 8,
+    "distance_hi": null,
+    "n": 6,
+    "rms": 0.5834466242481006
+  },
+  {
+    "model": "FRDM1992",
+    "fit_vintage": "AME1993",
+    "distance_lo": 0,
+    "distance_hi": 1,
+    "n": 1826,
+    "rms": 0.6692001577949694
+  },
+  {
+    "model": "FRDM1992",
+    "fit_vintage": "AME1993",
+    "distance_lo": 1,
+    "distance_hi": 2,
+    "n": 271,
+    "rms": 0.7100549467590415
+  },
+  {
+    "model": "FRDM1992",
+    "fit_vintage": "AME1993",
+    "distance_lo": 2,
+    "distance_hi": 3,
+    "n": 153,
+    "rms": 0.7123339358505854
+  },
+  {
+    "model": "FRDM1992",
+    "fit_vintage": "AME1993",
+    "distance_lo": 3,
+    "distance_hi": 5,
+    "n": 141,
+    "rms": 0.7172302323412798
+  },
+  {
+    "model": "FRDM1992",
+    "fit_vintage": "AME1993",
+    "distance_lo": 5,
+    "distance_hi": 8,
+    "n": 48,
+    "rms": 0.6096935183731488
+  },
+  {
+    "model": "FRDM1992",
+    "fit_vintage": "AME1993",
+    "distance_lo": 8,
+    "distance_hi": null,
+    "n": 6,
+    "rms": 0.543105189332448
+  },
+  {
+    "model": "HFB-14",
+    "fit_vintage": "AME2003",
+    "distance_lo": 0,
+    "distance_hi": 1,
+    "n": 2135,
+    "rms": 0.7144539204205991
+  },
+  {
+    "model": "HFB-14",
+    "fit_vintage": "AME2003",
+    "distance_lo": 1,
+    "distance_hi": 2,
+    "n": 146,
+    "rms": 0.9786372967509461
+  },
+  {
+    "model": "HFB-14",
+    "fit_vintage": "AME2003",
+    "distance_lo": 2,
+    "distance_hi": 3,
+    "n": 77,
+    "rms": 1.0543664843002716
+  },
+  {
+    "model": "HFB-14",
+    "fit_vintage": "AME2003",
+    "distance_lo": 3,
+    "distance_hi": 5,
+    "n": 71,
+    "rms": 1.0834635712788205
+  },
+  {
+    "model": "HFB-14",
+    "fit_vintage": "AME2003",
+    "distance_lo": 5,
+    "distance_hi": 8,
+    "n": 15,
+    "rms": 0.9749802696498027
+  },
+  {
+    "model": "HFB-14",
+    "fit_vintage": "AME2003",
+    "distance_lo": 8,
+    "distance_hi": null,
+    "n": 1,
+    "rms": 0.6195859999999982
+  },
+  {
+    "model": "HFB-17",
+    "fit_vintage": "AME2003",
+    "distance_lo": 0,
+    "distance_hi": 1,
+    "n": 2135,
+    "rms": 0.5656821409270418
+  },
+  {
+    "model": "HFB-17",
+    "fit_vintage": "AME2003",
+    "distance_lo": 1,
+    "distance_hi": 2,
+    "n": 146,
+    "rms": 0.7373471234837825
+  },
+  {
+    "model": "HFB-17",
+    "fit_vintage": "AME2003",
+    "distance_lo": 2,
+    "distance_hi": 3,
+    "n": 77,
+    "rms": 0.722732355192217
+  },
+  {
+    "model": "HFB-17",
+    "fit_vintage": "AME2003",
+    "distance_lo": 3,
+    "distance_hi": 5,
+    "n": 71,
+    "rms": 0.7366700827722235
+  },
+  {
+    "model": "HFB-17",
+    "fit_vintage": "AME2003",
+    "distance_lo": 5,
+    "distance_hi": 8,
+    "n": 15,
+    "rms": 0.6017683503971726
+  },
+  {
+    "model": "HFB-17",
+    "fit_vintage": "AME2003",
+    "distance_lo": 8,
+    "distance_hi": null,
+    "n": 1,
+    "rms": 0.7295859999999976
+  },
+  {
+    "model": "HFB-21",
+    "fit_vintage": "AME2003",
+    "distance_lo": 0,
+    "distance_hi": 1,
+    "n": 2135,
+    "rms": 0.5612131098106848
+  },
+  {
+    "model": "HFB-21",
+    "fit_vintage": "AME2003",
+    "distance_lo": 1,
+    "distance_hi": 2,
+    "n": 146,
+    "rms": 0.7751218269002659
+  },
+  {
+    "model": "HFB-21",
+    "fit_vintage": "AME2003",
+    "distance_lo": 2,
+    "distance_hi": 3,
+    "n": 77,
+    "rms": 0.7744202282798153
+  },
+  {
+    "model": "HFB-21",
+    "fit_vintage": "AME2003",
+    "distance_lo": 3,
+    "distance_hi": 5,
+    "n": 71,
+    "rms": 0.7108743252816153
+  },
+  {
+    "model": "HFB-21",
+    "fit_vintage": "AME2003",
+    "distance_lo": 5,
+    "distance_hi": 8,
+    "n": 15,
+    "rms": 0.6813104086046745
+  },
+  {
+    "model": "HFB-21",
+    "fit_vintage": "AME2003",
+    "distance_lo": 8,
+    "distance_hi": null,
+    "n": 1,
+    "rms": 0.6295860000000033
+  },
+  {
+    "model": "HFB-24",
+    "fit_vintage": "AME2012",
+    "distance_lo": 0,
+    "distance_hi": 1,
+    "n": 2336,
+    "rms": 0.5427429532335443
+  },
+  {
+    "model": "HFB-24",
+    "fit_vintage": "AME2012",
+    "distance_lo": 1,
+    "distance_hi": 2,
+    "n": 74,
+    "rms": 0.8650232725408668
+  },
+  {
+    "model": "HFB-24",
+    "fit_vintage": "AME2012",
+    "distance_lo": 2,
+    "distance_hi": 3,
+    "n": 29,
+    "rms": 0.8021714622762705
+  },
+  {
+    "model": "HFB-24",
+    "fit_vintage": "AME2012",
+    "distance_lo": 3,
+    "distance_hi": 5,
+    "n": 12,
+    "rms": 1.0981389532173667
+  },
+  {
+    "model": "HFB-24",
+    "fit_vintage": "AME2012",
+    "distance_lo": 5,
+    "distance_hi": 8,
+    "n": 3,
+    "rms": 0.5146832450744182
+  },
+  {
+    "model": "HFB-27*",
+    "fit_vintage": "AME2012",
+    "distance_lo": 0,
+    "distance_hi": 1,
+    "n": 2335,
+    "rms": 0.5058612828838495
+  },
+  {
+    "model": "HFB-27*",
+    "fit_vintage": "AME2012",
+    "distance_lo": 1,
+    "distance_hi": 2,
+    "n": 74,
+    "rms": 0.7354252256877317
+  },
+  {
+    "model": "HFB-27*",
+    "fit_vintage": "AME2012",
+    "distance_lo": 2,
+    "distance_hi": 3,
+    "n": 29,
+    "rms": 0.5959910596362257
+  },
+  {
+    "model": "HFB-27*",
+    "fit_vintage": "AME2012",
+    "distance_lo": 3,
+    "distance_hi": 5,
+    "n": 12,
+    "rms": 0.9530640642545146
+  },
+  {
+    "model": "HFB-27*",
+    "fit_vintage": "AME2012",
+    "distance_lo": 5,
+    "distance_hi": 8,
+    "n": 3,
+    "rms": 0.3130391180459726
+  },
+  {
+    "model": "HFB-31",
+    "fit_vintage": "AME2012",
+    "distance_lo": 0,
+    "distance_hi": 1,
+    "n": 2336,
+    "rms": 0.5649814515743956
+  },
+  {
+    "model": "HFB-31",
+    "fit_vintage": "AME2012",
+    "distance_lo": 1,
+    "distance_hi": 2,
+    "n": 74,
+    "rms": 0.9460728222553926
+  },
+  {
+    "model": "HFB-31",
+    "fit_vintage": "AME2012",
+    "distance_lo": 2,
+    "distance_hi": 3,
+    "n": 29,
+    "rms": 0.6903513905806639
+  },
+  {
+    "model": "HFB-31",
+    "fit_vintage": "AME2012",
+    "distance_lo": 3,
+    "distance_hi": 5,
+    "n": 12,
+    "rms": 1.17891254930409
+  },
+  {
+    "model": "HFB-31",
+    "fit_vintage": "AME2012",
+    "distance_lo": 5,
+    "distance_hi": 8,
+    "n": 3,
+    "rms": 1.0302288917648341
+  },
+  {
+    "model": "WS4",
+    "fit_vintage": "AME2012",
+    "distance_lo": 0,
+    "distance_hi": 1,
+    "n": 2336,
+    "rms": 0.2903969533285809
+  },
+  {
+    "model": "WS4",
+    "fit_vintage": "AME2012",
+    "distance_lo": 1,
+    "distance_hi": 2,
+    "n": 74,
+    "rms": 0.3715963126646436
+  },
+  {
+    "model": "WS4",
+    "fit_vintage": "AME2012",
+    "distance_lo": 2,
+    "distance_hi": 3,
+    "n": 29,
+    "rms": 0.33725406343621933
+  },
+  {
+    "model": "WS4",
+    "fit_vintage": "AME2012",
+    "distance_lo": 3,
+    "distance_hi": 5,
+    "n": 12,
+    "rms": 0.3253619245906523
+  },
+  {
+    "model": "WS4",
+    "fit_vintage": "AME2012",
+    "distance_lo": 5,
+    "distance_hi": 8,
+    "n": 3,
+    "rms": 0.06193471315560098
+  },
+  {
+    "model": "WS4+RBF",
+    "fit_vintage": "AME2012",
+    "distance_lo": 0,
+    "distance_hi": 1,
+    "n": 2336,
+    "rms": 0.1733938188752097
+  },
+  {
+    "model": "WS4+RBF",
+    "fit_vintage": "AME2012",
+    "distance_lo": 1,
+    "distance_hi": 2,
+    "n": 74,
+    "rms": 0.35067471259106237
+  },
+  {
+    "model": "WS4+RBF",
+    "fit_vintage": "AME2012",
+    "distance_lo": 2,
+    "distance_hi": 3,
+    "n": 29,
+    "rms": 0.34296049016553726
+  },
+  {
+    "model": "WS4+RBF",
+    "fit_vintage": "AME2012",
+    "distance_lo": 3,
+    "distance_hi": 5,
+    "n": 12,
+    "rms": 0.6077615868139961
+  },
+  {
+    "model": "WS4+RBF",
+    "fit_vintage": "AME2012",
+    "distance_lo": 5,
+    "distance_hi": 8,
+    "n": 3,
+    "rms": 0.08208061297894763
+  },
+  {
+    "model": "DZ28+RBF",
+    "fit_vintage": "AME2003",
+    "distance_lo": 0,
+    "distance_hi": 1,
+    "n": 2135,
+    "rms": 0.1924732476469273
+  },
+  {
+    "model": "DZ28+RBF",
+    "fit_vintage": "AME2003",
+    "distance_lo": 1,
+    "distance_hi": 2,
+    "n": 146,
+    "rms": 0.28573040805726635
+  },
+  {
+    "model": "DZ28+RBF",
+    "fit_vintage": "AME2003",
+    "distance_lo": 2,
+    "distance_hi": 3,
+    "n": 77,
+    "rms": 0.3214663789572199
+  },
+  {
+    "model": "DZ28+RBF",
+    "fit_vintage": "AME2003",
+    "distance_lo": 3,
+    "distance_hi": 5,
+    "n": 71,
+    "rms": 0.38856599184596696
+  },
+  {
+    "model": "DZ28+RBF",
+    "fit_vintage": "AME2003",
+    "distance_lo": 5,
+    "distance_hi": 8,
+    "n": 15,
+    "rms": 0.16647719142193937
+  },
+  {
+    "model": "DZ28+RBF",
+    "fit_vintage": "AME2003",
+    "distance_lo": 8,
+    "distance_hi": null,
+    "n": 1,
+    "rms": 0.06035600000011243
+  },
+  {
+    "model": "FRDM2012",
+    "fit_vintage": "AME2003",
+    "distance_lo": 0,
+    "distance_hi": 1,
+    "n": 2135,
+    "rms": 0.572335196061481
+  },
+  {
+    "model": "FRDM2012",
+    "fit_vintage": "AME2003",
+    "distance_lo": 1,
+    "distance_hi": 2,
+    "n": 146,
+    "rms": 0.8188019284564826
+  },
+  {
+    "model": "FRDM2012",
+    "fit_vintage": "AME2003",
+    "distance_lo": 2,
+    "distance_hi": 3,
+    "n": 77,
+    "rms": 0.812814068670506
+  },
+  {
+    "model": "FRDM2012",
+    "fit_vintage": "AME2003",
+    "distance_lo": 3,
+    "distance_hi": 5,
+    "n": 71,
+    "rms": 0.7629893450833953
+  },
+  {
+    "model": "FRDM2012",
+    "fit_vintage": "AME2003",
+    "distance_lo": 5,
+    "distance_hi": 8,
+    "n": 15,
+    "rms": 0.4452515254022914
+  },
+  {
+    "model": "FRDM2012",
+    "fit_vintage": "AME2003",
+    "distance_lo": 8,
+    "distance_hi": null,
+    "n": 1,
+    "rms": 0.059586000000003025
+  },
+  {
+    "model": "BSkG3",
+    "fit_vintage": "AME2020",
+    "distance_lo": 0,
+    "distance_hi": 1,
+    "n": 2457,
+    "rms": 0.6308355227428418
+  }
+]

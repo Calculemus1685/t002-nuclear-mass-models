@@ -1,11 +1,7 @@
-# Die Quelldaten werden heruntergeladen, nicht mitgeliefert: sie gehoeren
-# ihren Archiven, und code/fetch*.py holt sie mit Pruefsumme.
-data/
-# Die gelesene Literatur bleibt hier. Zeitschriftenartikel sind nicht frei.
+# third-party data and literature are fetched, not redistributed
+data/*
+!data/*.json
 literature/
-literatur/
-*.pdf
-!report/*.pdf
 __pycache__/
 *.pyc
-.ipynb_checkpoints/
+.venv/

@@ -1,6 +1,6 @@
 {
   "python": "3.12.13",
-  "executable": "/home/USER/miniforge3/envs/agsci/bin/python",
+  "executable": "~/miniforge3/envs/agsci/bin/python",
   "platform": "Linux-7.0.0-30-generic-x86_64-with-glibc2.39",
   "packages": {
     "numpy": "2.5.2",

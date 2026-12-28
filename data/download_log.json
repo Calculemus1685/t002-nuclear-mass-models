@@ -1,0 +1,212 @@
+{
+  "generated": "2026-09-07",
+  "files": [
+    {
+      "file": "ame1993_mass_rmd.mas93",
+      "url": "https://www-nds.iaea.org/amdc/masstables/Ame1993/mass_rmd.mas93",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 318017,
+      "sha256": "49fbdd163bde0c4b19c3380a2dc0e35127abceac01e41935c0004370b15349d6",
+      "description": "AME1993 rounded mass table (Audi & Wapstra, Nucl. Phys. A565 (1993) 1)"
+    },
+    {
+      "file": "ame1993_mass_exp.mas93",
+      "url": "https://www-nds.iaea.org/amdc/masstables/Ame1993/mass_exp.mas93",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 318275,
+      "sha256": "564d162d12227920149d29445521a7d0f7318c4f1bde153f410df773a19007cf",
+      "description": "AME1993 mass table, experimental-precision version"
+    },
+    {
+      "file": "ame1995_mass_exp.mas95",
+      "url": "https://www-nds.iaea.org/amdc/masstables/Ame1995/mass_exp.mas95",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 371250,
+      "sha256": "bf8f6fb685100467b2f522d8fb4862089f4843b2354be3653e5b67488294eeb3",
+      "description": "AME1995 mass table (Audi & Wapstra, Nucl. Phys. A595 (1995) 409)"
+    },
+    {
+      "file": "ame2003_mass.mas03",
+      "url": "https://www-nds.iaea.org/amdc/masstables/Ame2003/mass.mas03",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 387460,
+      "sha256": "33405560376f2adfb190beec44213523ec79149804df94e436d608019a4c70d1",
+      "description": "AME2003 mass table (Audi, Wapstra & Thibault, Nucl. Phys. A729 (2003) 337)"
+    },
+    {
+      "file": "ame2012_mass.mas12",
+      "url": "https://www-nds.iaea.org/amdc/ame2012/mass.mas12",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 408663,
+      "sha256": "81e887c71c2c54c76caea36fd861b195a7f3eeb77d04b520e05fa97e0eedd7f3",
+      "description": "AME2012 mass table (Wang et al., Chin. Phys. C36 (2012) 1603)"
+    },
+    {
+      "file": "ame2016_mass16.txt",
+      "url": "https://www-nds.iaea.org/amdc/ame2016/mass16.txt",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 418937,
+      "sha256": "2167f57a2a98331e4649b2dd2b658a9006ed4fba1975729ebfe52a42b4b9218a",
+      "description": "AME2016 mass table (Wang et al., Chin. Phys. C41 (2017) 030003)"
+    },
+    {
+      "file": "ame2020_mass.mas20.txt",
+      "url": "https://www-nds.iaea.org/amdc/ame2020/mass_1.mas20.txt",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 472648,
+      "sha256": "e8599c6d7f724fac91934e59f1b9de8fb8f63e820f4b39456b790665ed2a3307",
+      "description": "AME2020 mass table (Wang et al., Chin. Phys. C45 (2021) 030003)"
+    },
+    {
+      "file": "frdm1992_mass-frdm95.dat",
+      "url": "https://www-nds.iaea.org/RIPL-3/masses/mass-frdm95.dat",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 780552,
+      "sha256": "3ac1c1777031cde8cd6848de78c780205d8c5103070ba38c6723d098ee7e518b",
+      "description": "FRDM(1992) mass table as distributed in RIPL-3 (Moeller, Nix, Myers & Swiatecki, At. Data Nucl. Data Tables 59 (1995) 185)"
+    },
+    {
+      "file": "frdm1992_mass-frdm95.readme",
+      "url": "https://www-nds.iaea.org/RIPL-3/masses/mass-frdm95.readme",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 3399,
+      "sha256": "352892f0ed1200ae1d544fe779a86e9f401fe908a062f1e86a960942ff162dfb",
+      "description": "RIPL-3 format description for mass-frdm95.dat"
+    },
+    {
+      "file": "frdm2012_arxiv_1508.06294.tar.gz",
+      "url": "https://arxiv.org/e-print/1508.06294",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 2687577,
+      "sha256": "b8444349887b8a9c05aa38163b75d0525367a92d09fb1905ec82cde5b6dbac5c",
+      "description": "FRDM(2012) source package; the mass table is the tabular in the LaTeX file (Moeller, Sierk, Ichikawa & Sagawa, At. Data Nucl. Data Tables 109-110 (2016) 1)"
+    },
+    {
+      "file": "hfb14.dat",
+      "url": "http://www.astro.ulb.ac.be/Nucdata/Masses/hfb14-plain",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 654497,
+      "sha256": "a08bd5362ce67581441407a77312a002ecc512bd1e12a84e8745396fa7bd1810",
+      "description": "HFB-14 mass table, BRUSLIB (Goriely, Samyn & Pearson, Phys. Rev. C75 (2007) 064312)"
+    },
+    {
+      "file": "hfb17.dat",
+      "url": "http://www.astro.ulb.ac.be/bruslib/nucdata/hfb17-dat",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 847592,
+      "sha256": "2bd387382fe5dc4cc67b670e9de999ba0591281b900405427ec8a82884dc7f6e",
+      "description": "HFB-17 mass table, BRUSLIB (Goriely, Chamel & Pearson, Phys. Rev. Lett. 102 (2009) 152503)"
+    },
+    {
+      "file": "hfb21.dat",
+      "url": "http://www.astro.ulb.ac.be/bruslib/nucdata/hfb21-dat",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 847390,
+      "sha256": "9060800adddf2133b0331f959f0fb8de243bf1bb361dcd78470ba98534447361",
+      "description": "HFB-21 mass table, BRUSLIB (Goriely, Chamel & Pearson, Phys. Rev. C82 (2010) 035804)"
+    },
+    {
+      "file": "hfb24.dat",
+      "url": "http://www.astro.ulb.ac.be/bruslib/nucdata/hfb24-dat",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 847895,
+      "sha256": "23ced4dcf37a9ba7a06130dce16f9148a17e4591118857c6779e3ff06a76f63e",
+      "description": "HFB-24 mass table, BRUSLIB (Goriely, Chamel & Pearson, Phys. Rev. C88 (2013) 024308)"
+    },
+    {
+      "file": "hfb27.dat",
+      "url": "http://www.astro.ulb.ac.be/bruslib/nucdata/hfb27-dat",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 847289,
+      "sha256": "a2b4830f46fdde71e30d0f68c026911a8150f856ce621db3cfbb09f66af6018b",
+      "description": "HFB-27 mass table, BRUSLIB (Goriely, Chamel & Pearson, Phys. Rev. C88 (2013) 061302)"
+    },
+    {
+      "file": "hfb31.dat",
+      "url": "http://www.astro.ulb.ac.be/bruslib/nucdata/hfb31-dat",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 966772,
+      "sha256": "bee2186823474afdd062a78be20304a6142ea00ffa72eaa5f22e29d1c5a362ff",
+      "description": "HFB-31 mass table, BRUSLIB (Goriely, Chamel & Pearson, Phys. Rev. C93 (2016) 034337)"
+    },
+    {
+      "file": "bskg3.dat",
+      "url": "http://www.astro.ulb.ac.be/bruslib/nucdata/bskg03-dat",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 2113510,
+      "sha256": "6caff2762ea1ce8deb3707ac16d286bdb084ea97fdf084d5783a157fb20543b6",
+      "description": "BSkG3 mass table, BRUSLIB (Grams et al., Eur. Phys. J. A59 (2023) 270)"
+    },
+    {
+      "file": "ws4.txt",
+      "url": "http://www.imqmd.com/mass/WS4.txt",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 1260631,
+      "sha256": "9492ef1451a72321d12d1ebe496570e0d8f3ed491de22a25b64b950859d8de3e",
+      "description": "WS4 mass table (Wang, Liu, Wu & Meng, Phys. Lett. B734 (2014) 215)"
+    },
+    {
+      "file": "ws4_rbf.txt",
+      "url": "http://www.imqmd.com/mass/WS4_RBF.txt",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 461260,
+      "sha256": "db1971aed12242afdf877a8894bfb3fbc0f63522961301ed3e44367edf1a0fd0",
+      "description": "WS4+RBF mass table: WS4 with a radial-basis-function correction (Wang & Liu, Phys. Rev. C84 (2011) 051303)"
+    },
+    {
+      "file": "dz28_rbf.txt",
+      "url": "http://www.imqmd.com/mass/DZ28_RBF.txt",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 261493,
+      "sha256": "c93989b4b3fc4831e077f9d930ca3bb6291da679e7af2085dfa41574f6cccd94",
+      "description": "DZ28+RBF mass table (Wang & Liu, Phys. Rev. C84 (2011) 051303)"
+    },
+    {
+      "file": "duflo-zuker96.f",
+      "url": "https://www-nds.iaea.org/RIPL-3/masses/duflo-zuker96.f",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 12231,
+      "sha256": "cccc8406cfdd0fb79c11ace0dcae2b06df443fa4c4fc852f3114b657a125a25a",
+      "description": "Duflo-Zuker mass formula, Fortran source as distributed in RIPL-3"
+    },
+    {
+      "file": "duflo-zuker96.readme",
+      "url": "https://www-nds.iaea.org/RIPL-3/masses/duflo-zuker96.readme",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 1646,
+      "sha256": "b08139fd185e82ff9699b206f4baa15792319c6e1c4c824ab507394c6f5d633e",
+      "description": "RIPL-3 note on the Duflo-Zuker source"
+    },
+    {
+      "file": "Duflo-Zuker-program.zip",
+      "url": "https://www-nds.iaea.org/amdc/Duflo-Zuker-program.zip",
+      "status": "cached",
+      "retrieved": "2026-09-07",
+      "bytes": 1692731,
+      "sha256": "7a4d02251d5faed9d432d29f98e263ed359c440742d435ced83c27e78cc725ee",
+      "description": "Duflo-Zuker program package as distributed by the AMDC"
+    }
+  ]
+}

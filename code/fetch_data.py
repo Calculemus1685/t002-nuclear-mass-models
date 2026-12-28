@@ -5,20 +5,29 @@ Writes ``data/download_log.json``: one entry per file with the URL it came from,
 the date of retrieval, the byte count and the SHA-256 digest.  Nothing else in
 this task reads a file that is not listed there.
 
+A download is accepted only if its digest equals the one in
+``data/expected_files.json``, the files the published numbers were computed from.
+An origin server that is down, or that answers a script with a block page, is
+replaced by the mirror of the Atomic Mass Data Center or by the copy in the
+Internet Archive, under the same condition.
+
 Run:  python code/fetch_data.py [--force]
 """
 import argparse
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
 LOG = ROOT / "data" / "download_log.json"
+EXPECTED = json.loads((ROOT / "data" / "expected_files.json").read_text())["files"]
 
 # (local name, url, what it is)
 SOURCES = [
@@ -121,22 +130,49 @@ def sha256(path: Path) -> str:
     return h.hexdigest()
 
 
+def candidates(url: str) -> list:
+    """The origin first, then places that hold the same file."""
+    urls = [url]
+    amdc = re.match(r"https://www-nds\.iaea\.org/amdc/(.+)", url)
+    if amdc:
+        path = re.sub(r"^ame(20\d\d)/", r"masstables/Ame\1/", amdc.group(1))
+        urls.append("https://amdc.impcas.ac.cn/" + path)
+    if "arxiv.org" not in url:
+        urls.append("https://web.archive.org/web/2024id_/" + url)
+    return urls
+
+
 def fetch(name: str, url: str, force: bool) -> dict:
     dest = RAW / name
+    want = EXPECTED[name]["sha256"]
     entry = {"file": name, "url": url}
-    if dest.exists() and not force:
+    if dest.exists() and not force and sha256(dest) == want:
         entry["status"] = "cached"
     else:
-        cmd = ["curl", "-sS", "--max-time", "180", "-L", "-A", UA, "-o", str(dest), url]
-        proc = subprocess.run(cmd, capture_output=True, text=True)
-        if proc.returncode != 0:
+        part = dest.with_name(dest.name + ".part")
+        errors = []
+        for u in candidates(url):
+            proc = subprocess.run(
+                ["curl", "-sS", "-f", "--connect-timeout", "10", "--max-time", "60",
+                 "-L", "-A", UA, "-o", str(part), u], capture_output=True, text=True)
+            if proc.returncode != 0:
+                errors.append(f"{u}: {(proc.stderr or '').strip()[:200]}")
+            elif sha256(part) != want:
+                errors.append(f"{u}: {part.stat().st_size} bytes, not the expected file")
+            else:
+                part.replace(dest)
+                entry["status"] = "downloaded"
+                entry["retrieved_from"] = u
+                break
+        part.unlink(missing_ok=True)
+        if errors:
+            entry["not_usable"] = errors
+        if "status" not in entry:
             entry["status"] = "failed"
-            entry["error"] = (proc.stderr or "").strip()[:400]
             return entry
-        entry["status"] = "downloaded"
     entry["retrieved"] = date.today().isoformat()
     entry["bytes"] = dest.stat().st_size
-    entry["sha256"] = sha256(dest)
+    entry["sha256"] = want
     return entry
 
 
@@ -147,8 +183,9 @@ def main() -> int:
 
     RAW.mkdir(parents=True, exist_ok=True)
     entries = []
-    for name, url, what in SOURCES:
-        e = fetch(name, url, args.force)
+    with ThreadPoolExecutor(4) as pool:
+        results = list(pool.map(lambda s: fetch(s[0], s[1], args.force), SOURCES))
+    for (name, url, what), e in zip(SOURCES, results):
         e["description"] = what
         entries.append(e)
         print(f"{e['status']:>10}  {e.get('bytes', 0):>9}  {name}", file=sys.stderr)

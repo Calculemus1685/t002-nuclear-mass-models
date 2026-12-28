@@ -1,0 +1,257 @@
+{
+ ".gitignore": {
+  "bytes": 123,
+  "sha256": "ef79b373e753a227b570d66d2c9124be016f04dddb684243b10b063c0c1821c3"
+ },
+ "ASSUMPTIONS.md": {
+  "bytes": 11903,
+  "sha256": "72823732042b2ff7ec76213769634a4ee7210c16163961964eefcbb8fc6fd961"
+ },
+ "CITATION.cff": {
+  "bytes": 448,
+  "sha256": "6689d398780d83909832b2b9bfd99a1cedd1e2f448476ef964732ec788271d84"
+ },
+ "DISCREPANCIES.md": {
+  "bytes": 9791,
+  "sha256": "3cd374ab4c4e9b05c79701251b56f64ead413db147a2197dc6a1aab762b8921f"
+ },
+ "LICENSE": {
+  "bytes": 1071,
+  "sha256": "61194a6ec5bdb684f994aea2870e0e5616ed40f68f2a80797440e2088af452a5"
+ },
+ "METHOD.md": {
+  "bytes": 17258,
+  "sha256": "dd57b8f2cd75ae02d71f14f66dc7872b37a2cd250f09846287986687a06962f1"
+ },
+ "README.md": {
+  "bytes": 2402,
+  "sha256": "4db31cf3c8a8d5dd2789661b4978de9c00b5b1e1de705d0c8eef6115c411dee0"
+ },
+ "code/ame.py": {
+  "bytes": 6759,
+  "sha256": "37febf4a97b2518fb7f4887c1a84e2576a68f1a05f866a9b6c194d519933877d"
+ },
+ "code/analysis.py": {
+  "bytes": 14949,
+  "sha256": "4271f22d25ba5de75c9e7a9cbef2476bd8085bcdd7c77dcca5d645edd91784cb"
+ },
+ "code/bethe_bacher.py": {
+  "bytes": 8140,
+  "sha256": "8874374b2c75e8c8d45d74b93df65459bcd0e380b07a75407fb75c601ffd9248"
+ },
+ "code/extract_frdm2012.py": {
+  "bytes": 3829,
+  "sha256": "7b39df4153cdf0e05942c564a73454ec51a7960c452a5fe2a9be43799d7945c8"
+ },
+ "code/fetch_data.py": {
+  "bytes": 8895,
+  "sha256": "d88e3293fb29e54423e56b320a96059606f638e857fe23c7209f112838f2be26"
+ },
+ "code/figures.py": {
+  "bytes": 18888,
+  "sha256": "d813427ec3c6c568b0c96314a5da0ee7caca89f6085f6dca59ab13000d23c3b2"
+ },
+ "code/literature.py": {
+  "bytes": 1847,
+  "sha256": "71e7161f152c2a6ec074a420a98f4ae1af880740d678ed1e5b10655d7d8717e7"
+ },
+ "code/make_draft.py": {
+  "bytes": 82425,
+  "sha256": "765fc6dd4645a73b62f743873952c8f158d579fc46d189b170c4d15979a70b3f"
+ },
+ "code/models.py": {
+  "bytes": 10159,
+  "sha256": "a0899e063e1412c2114137420dfda124618481abb79473b0dda37a758e0d4351"
+ },
+ "code/parameter_audit.py": {
+  "bytes": 5270,
+  "sha256": "b82f66962c0c31a98a34d772128ddf603304d235d4dfac75dd03f889d094ffaf"
+ },
+ "code/plotting.py": {
+  "bytes": 3664,
+  "sha256": "9d491902d148881cd0de4fe6b221ef16cd3e4a65a56f189a0718c3f39a6d3883"
+ },
+ "code/semf.py": {
+  "bytes": 2787,
+  "sha256": "e7af078a1b7bfe74ac38a7d7a2756a6d8debd98f65ff0a3beece5a5eab23e7a2"
+ },
+ "code/validate.py": {
+  "bytes": 13218,
+  "sha256": "78ce3c611a2307c372a1eb353edb5bd40322178c6be6442fa8ad1dae29866476"
+ },
+ "data/download_log.json": {
+  "bytes": 8819,
+  "sha256": "3868a85c34973596c9c2b463e86d4f6b5fefc3fae3aea329fe9046584d7f6a5f",
+  "keys": [
+   "generated",
+   "files"
+  ]
+ },
+ "data/expected_files.json": {
+  "bytes": 3341,
+  "sha256": "1fe92dfdb48f7237920b9831157d12714378e482b859cea40764cc0c3ae5989c",
+  "keys": [
+   "note",
+   "files"
+  ]
+ },
+ "data/parameter_counts.json": {
+  "bytes": 12993,
+  "sha256": "51c1a96f287bdeda2c3d4f174e4034184d30bf1256b92da65a1cd27bdfd83ca3",
+  "keys": [
+   "convention",
+   "models"
+  ]
+ },
+ "paper/figures/fig1_calcium_chain.png": {
+  "bytes": 134099,
+  "sha256": "5551b3fe4237aa8619139284ab6539f47ef4621ae2be6b9b48333fb8aa5691b6"
+ },
+ "paper/figures/fig2_parameters_vs_rms.png": {
+  "bytes": 44323,
+  "sha256": "6348ddee3d9d4593ffac095fcbb113da2d488b3da359c99a8a0c8f8c9362f62f"
+ },
+ "paper/figures/fig3_timeline.png": {
+  "bytes": 79782,
+  "sha256": "c7381c3bd542f09c7e302dc15146bad1092e31e96a9e29dcf1fad388550ae296"
+ },
+ "paper/figures/fig4_distance.png": {
+  "bytes": 94307,
+  "sha256": "bb3bce13ee6e2c527014c62826f8ff3b0872059f1f416e1706dc0892526a6634"
+ },
+ "paper/figures/fig5_semf_coefficients.png": {
+  "bytes": 50806,
+  "sha256": "89a936a7f83810661cf41b723382f0a9dd6caaed1df43bb045916814dbfb53b6"
+ },
+ "paper/figures/fig6_bethe_bacher.png": {
+  "bytes": 108489,
+  "sha256": "d805a3396d50622770351caf12f475e02a0972bde9b75a20a858dd997725b539"
+ },
+ "paper/paper.md": {
+  "bytes": 59514,
+  "sha256": "36188d8a2c6bfd0ca3f86e9464f1a0de4b2ac95a2cabe32176be061f6542da88"
+ },
+ "paper/paper.pdf": {
+  "bytes": 532367,
+  "sha256": "b4552ab962c5acc5bc3d134dd34c1d29da5848bb580ea66173915d30788ba289"
+ },
+ "paper/paper.tex": {
+  "bytes": 58716,
+  "sha256": "38de6d38b0c94a9acfea7d82e9e96632f976969dafe442298b9ef2dcae07377f"
+ },
+ "paper.json": {
+  "bytes": 2505,
+  "sha256": "24f1f4a4653934ededb388b092a4113cdaa6fb53cec9d9160d74e6d8bbc662ec",
+  "keys": [
+   "title",
+   "date",
+   "version_of",
+   "author",
+   "responsible_researcher",
+   "contact",
+   "repository",
+   "field",
+   "further_fields",
+   "keywords",
+   "licence",
+   "method",
+   "environment",
+   "recompute",
+   "data",
+   "findings",
+   "not_included"
+  ]
+ },
+ "requirements.txt": {
+  "bytes": 225,
+  "sha256": "c193609cab31a1d01a7b1c7c123d4a365fb2ad50a3c18783192a61729eba5620"
+ },
+ "results/distance.json": {
+  "bytes": 11993,
+  "sha256": "3c72099cea159b0d7f8d5dce9a89c5ed667ea2020e2abf780c4fa070ee6a0073",
+  "entries": 80
+ },
+ "results/drift.json": {
+  "bytes": 1718,
+  "sha256": "2cc7f8f404befcadfdc9f86cc1a1a8650b2366d5ba132b237b7f24804267fb4b",
+  "entries": 5
+ },
+ "results/env-2026-09-05.json": {
+  "bytes": 549,
+  "sha256": "d38ef902946182e9ba767da2fdcf63e28fd7b897e4d2e0f00e80319bdad117c6",
+  "keys": [
+   "python",
+   "executable",
+   "platform",
+   "packages",
+   "missing",
+   "pdflatex",
+   "git"
+  ]
+ },
+ "results/figures/fig1_calcium_chain.pdf": {
+  "bytes": 32291,
+  "sha256": "c74cf4125b255512e8dd17b72392103f4fdee044f402c492f0615ce2952eefbf"
+ },
+ "results/figures/fig2_parameters_vs_rms.pdf": {
+  "bytes": 25321,
+  "sha256": "a426c7cf7cb9303d827bc4981d8dd5622d03ad5d55bd4ea47912767a56a51adc"
+ },
+ "results/figures/fig3_timeline.pdf": {
+  "bytes": 32713,
+  "sha256": "ab453b2e63931740b2124dbfe04c33b56641ab9ff4b347f6a6327b11ef9ee7a9"
+ },
+ "results/figures/fig4_distance.pdf": {
+  "bytes": 32660,
+  "sha256": "7b711bd15644fc824f065ca798949093b2e3844d1fcd822b023beca16b124771"
+ },
+ "results/figures/fig5_semf_coefficients.pdf": {
+  "bytes": 23098,
+  "sha256": "d4dab3fae248d6231d6a30961c800c6df203b18c8352053d53eee814fa0bb676"
+ },
+ "results/figures/fig6_bethe_bacher.pdf": {
+  "bytes": 41964,
+  "sha256": "e4c8a76b6c46451c1d1ac779877a2ae5c471d2f6c847c9f91a9820b3e86e23a2"
+ },
+ "results/frontier.json": {
+  "bytes": 14167,
+  "sha256": "a4ff221fe88870ce5d0d56f039bd05b8d500f7ed0eab9d963a315baca275d414",
+  "entries": 60
+ },
+ "results/model_residuals.json": {
+  "bytes": 12126,
+  "sha256": "024da3c83f7422ad9005b3f0abcf1f110ae764e753d457f27279b4834773ae19",
+  "entries": 15
+ },
+ "results/parameters.json": {
+  "bytes": 2093,
+  "sha256": "3ac6e3182f4302505ba9dc7aa696b13eea6d9b0d9734667a63f560a03e75835f",
+  "keys": [
+   "mechanical"
+  ]
+ },
+ "results/semf_fits.json": {
+  "bytes": 6190,
+  "sha256": "334b39e02e42633c9aaa7f91287a8b1a86820e163f58e6b7ae29ae29f2902aa8",
+  "keys": [
+   "D_H_MeV",
+   "D_n_MeV",
+   "fits"
+  ]
+ },
+ "results/validation.json": {
+  "bytes": 10529,
+  "sha256": "7ba2968ba47f2c2bbe910f9bfac144b3254ffde873c2788ff86d1b9bdb959cd5",
+  "entries": 15
+ },
+ "results/valley.json": {
+  "bytes": 11321,
+  "sha256": "25be65d7b7011fed35dbf96b0fa53e853e24b8f54a4458969a9f87276898cf9d",
+  "entries": 105
+ },
+ "results/vintages.json": {
+  "bytes": 1877,
+  "sha256": "af0108ad8a1554dd1614485aab363aff6cf817eb1a8cbf66039ff817fef79a59",
+  "entries": 6
+ }
+}

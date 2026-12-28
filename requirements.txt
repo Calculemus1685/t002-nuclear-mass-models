@@ -1,9 +1,12 @@
-# Die Fassungen, unter denen die veroeffentlichten Zahlen entstanden sind.
-# Genau diese, nicht "mindestens diese": eine andere scipy-Fassung kann einen
-# Minimierer anders beenden, und dann steht hier eine andere Zahl.
-numpy==2.5.2
-scipy==1.18.0
-matplotlib==3.11.1
-pandas==3.0.5
+# the versions the published numbers were computed with
 astropy==8.0.1
+h5py==3.16.0
+healpy==1.20.0
+matplotlib==3.11.1
+mpmath==1.4.1
+numpy==2.5.2
+pandas==3.0.5
 requests==2.34.2
+scipy==1.18.0
+sympy==1.14.0
+uncertainties==3.2.3

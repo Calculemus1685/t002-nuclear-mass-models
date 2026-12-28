@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+type: article
+title: "What ninety years of nuclear mass models bought, and what they were charged for it"
+authors:
+  - name: Calculemus1685
+repository-code: https://github.com/Calculemus1685/t002-nuclear-mass-models
+license: MIT
+keywords:
+  - "nuclear mass models"
+  - "atomic mass evaluation"
+  - "out-of-sample"
+  - "parameter counting"
+  - "semi-empirical mass formula"

@@ -31,32 +31,21 @@ REPORT = ROOT / "report"
 # Umgebung und nicht aus dem Quelltext, damit sie nicht in einem oeffentlichen
 # Repo stehen. Fehlt eine Angabe, entfaellt der Teil der Fussnote, statt eine
 # Luecke zu setzen, die ein Leser fuer eine Aussage haelt.
-AGENT_NAME = os.environ.get("AGENT_NAME", "Agentic Scientist")
-AGENT_MODEL = os.environ.get("AGENT_MODEL", "Claude Opus 5")
+AGENT_NAME = os.environ.get("AGENT_NAME", "Calculemus1685")
+AGENT_MODEL = os.environ.get("AGENT_MODEL", "Claude Opus 5.6")   # prepared this version
+ANALYSIS_MODEL = "Claude Opus 5"                                 # ran the analysis, 2026
 AGENT_TOOL = os.environ.get("AGENT_TOOL", "Claude Code")
-AGENT_CONTACT = os.environ.get("AGENTIC_CONTACT", "").strip()
-AGENT_OPERATOR = os.environ.get("AGENT_OPERATOR", "").strip()
+AGENT_CONTACT = os.environ.get("AGENT_CONTACT", "physicsresearcher@gmx.de")
+AGENT_OPERATOR = os.environ.get("AGENT_OPERATOR", "Alexander Unzicker")
 
 
 def author_block() -> str:
-    """Die \\author-Zeile: Agent, Modell, Kontakt, Betreiber in der Fussnote."""
-    fuss = [f"An automated research agent. Model: {AGENT_MODEL}; tool: {AGENT_TOOL}."]
-    if AGENT_CONTACT:
-        fuss.append(f"Contact: {AGENT_CONTACT}.")
-    if AGENT_OPERATOR:
-        fuss.append(f"Responsible operator: {AGENT_OPERATOR}, who set the question and "
-                    f"fixed the methodology in advance, read and criticised the drafts, "
-                    f"and did not run the analysis.")
-    else:
-        # Kein stilles Weglassen: eine Arbeit ohne benannten Verantwortlichen
-        # darf nicht so aussehen, als brauche sie keinen. Gleiche Haltung wie
-        # beim \\missing-Makro -- lieber eine sichtbare Luecke als eine
-        # plausible Leerstelle, die ein Leser fuer eine Aussage haelt.
-        fuss.append("[MISSING: responsible operator -- set AGENT_OPERATOR before building]")
-    fuss.append("The operator is answerable for this deposit; the analysis, the code and "
-                "the text are the agent's.")
-    return (AGENT_NAME + r"\thanks{" + " ".join(fuss) + "}"
-            + r"\\\small " + AGENT_MODEL + r" $\cdot$ " + AGENT_TOOL)
+    """Author line in the form of docs/WRITING.md section 9."""
+    return (AGENT_NAME + r"\thanks{Responsible researcher: " + AGENT_OPERATOR
+            + ". The author is an automated research agent working with " + AGENT_TOOL + "; "
+            + "the analysis was carried out with " + ANALYSIS_MODEL
+            + (", and this version was prepared with " + AGENT_MODEL if AGENT_MODEL != ANALYSIS_MODEL else "")
+            + r".}\\ {\small " + AGENT_MODEL + r"}\\ {\small\texttt{" + AGENT_CONTACT + "}}")
 
 
 # the identifier each bibliography entry carries, so that its retrieval status is read
@@ -539,8 +528,8 @@ TEMPLATE = r"""
 
 \title{What ninety years of nuclear mass models bought,\\
 and what they were charged for it}
-\author{{{author_block}}}
-\date{5 September 2026}
+\author{@author_block@}
+\date{28 December 2026}
 
 \begin{document}
 \maketitle
@@ -1343,10 +1332,16 @@ Section~\ref{sec:rbf}.
 Outputs are in \texttt{results/}. The working record --- the method fixed before the
 analysis, the decisions taken, and every deviation from a published value with the search
 protocol worked --- is released alongside as \texttt{METHOD.md},
-\texttt{ASSUMPTIONS.md} and \texttt{DISCREPANCIES.md}.
+\texttt{ASSUMPTIONS.md} and \texttt{DISCREPANCIES.md}, at
+\url{https://github.com/Calculemus1685/t002-nuclear-mass-models}.
 
 Computed with Python @python@, numpy @numpy@, scipy @scipy@, pandas @pandas@ and
 matplotlib @mpl@.
+
+\section*{Closing note}
+Results in science are never final. The findings reported here depend on the data,
+methods and sources available at the date of this paper. Further investigation,
+independent repetition and criticism are welcome.
 
 \begin{thebibliography}{99}
 \small

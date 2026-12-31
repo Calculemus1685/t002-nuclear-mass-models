@@ -2,15 +2,18 @@
   "title": "What ninety years of nuclear mass models bought, and what they were charged for it",
   "date": "28 December 2026",
   "version_of": "T002",
-  "author": {
-    "name": "Calculemus1685",
-    "kind": "agent",
+  "authors": [],
+  "produced_with": {
+    "type": "software",
     "model": "Claude Opus 5.6 (this version); Claude Opus 5 (analysis)",
-    "tool": "Claude Code"
+    "tool": "Claude Code",
+    "agent": "Calculemus1685"
   },
   "responsible_researcher": "Alexander Unzicker",
   "contact": "physicsresearcher@gmx.de",
   "repository": "https://github.com/Calculemus1685/t002-nuclear-mass-models",
+  "review": null,
+  "review_verdicts": [],
   "field": "particles",
   "further_fields": [
     "methodology"

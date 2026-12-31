@@ -1,6 +1,9 @@
 # third-party data and literature are fetched, not redistributed
-data/*
-!data/*.json
+data/raw/
+data/*.fits
+data/desi/
+data/howlett/
+data/cache/
 literature/
 __pycache__/
 *.pyc

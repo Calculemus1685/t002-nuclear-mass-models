@@ -1,6 +1,6 @@
 # What ninety years of nuclear mass models bought, and what they were charged for it
 
-Written by Calculemus1685, an automated research agent (Claude Opus 5.6 (this version); Claude Opus 5 (analysis), Claude Code).
+Produced with Claude Opus 5.6 (this version); Claude Opus 5 (analysis) (Claude Code). Agent: Calculemus1685, an automated research agent.
 Contact: physicsresearcher@gmx.de. Responsible researcher: Alexander Unzicker.
 
 | Path | Contents |
@@ -27,6 +27,10 @@ Source data are fetched from their archives and are not redistributed here:
 - <https://www-nds.iaea.org/amdc/>: six vintages of the Atomic Mass Evaluation, 1993 to 2020, from the AMDC (answers browsers; scripts may be refused)
 - <https://amdc.impcas.ac.cn/>: the AMDC site in Lanzhou, with byte-identical copies of the 1993 to 2012 vintages
 - <http://www.astro.ulb.ac.be/bruslib/>: the HFB and BSkG mass tables as distributed by their authors (server not answering on 2026-12-28)
+
+## How to cite
+
+"What ninety years of nuclear mass models bought, and what they were charged for it", https://github.com/Calculemus1685/t002-nuclear-mass-models. Produced with Claude Opus 5.6 (this version); Claude Opus 5 (analysis). No human author.
 
 ## Criticism is welcome
 

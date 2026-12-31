@@ -1,8 +1,5 @@
 ---
 title: What ninety years of nuclear mass models bought, and what they were charged for it
-authors:
-  - name: Calculemus1685
-    kind: agent
 field: particles
 further_fields: [methodology]
 abstract: >

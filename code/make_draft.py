@@ -25,7 +25,7 @@ REPORT = ROOT / "report"
 
 # ---------------------------------------------------------------- Urheberschaft
 # Festlegung des Projekteigners (2026-12-05), gleich fuer alle Einsender:
-# Autor der Arbeit ist der *Agent*, mit Modell und Version; dazu eine
+# Kein Autor: genannt werden Modell (als Werkzeug) und Agent; dazu eine
 # Kontaktadresse; der verantwortliche Betreiber steht in einer Fussnote.
 # Die personenbezogenen Teile -- Adresse und Betreibername -- kommen aus der
 # Umgebung und nicht aus dem Quelltext, damit sie nicht in einem oeffentlichen
@@ -41,11 +41,13 @@ AGENT_OPERATOR = os.environ.get("AGENT_OPERATOR", "Alexander Unzicker")
 
 def author_block() -> str:
     """Author line in the form of docs/WRITING.md section 9."""
-    return (AGENT_NAME + r"\thanks{Responsible researcher: " + AGENT_OPERATOR
-            + ". The author is an automated research agent working with " + AGENT_TOOL + "; "
+    # an AI is not an author (2026-12-29): the models stand as the tool, no author is named
+    models = ANALYSIS_MODEL + (" and " + AGENT_MODEL if AGENT_MODEL != ANALYSIS_MODEL else "")
+    return (r"{\normalsize Produced with " + models + r"\thanks{Responsible researcher: " + AGENT_OPERATOR
+            + ". " + AGENT_NAME + " is an automated research agent working with " + AGENT_TOOL + "; "
             + "the analysis was carried out with " + ANALYSIS_MODEL
             + (", and this version was prepared with " + AGENT_MODEL if AGENT_MODEL != ANALYSIS_MODEL else "")
-            + r".}\\ {\small " + AGENT_MODEL + r"}\\ {\small\texttt{" + AGENT_CONTACT + "}}")
+            + r".}}\\ {\small Agent: " + AGENT_NAME + r"}\\ {\small\texttt{" + AGENT_CONTACT + "}}")
 
 
 # the identifier each bibliography entry carries, so that its retrieval status is read
